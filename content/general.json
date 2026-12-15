@@ -6,7 +6,7 @@
   "version": "V.01",
   "demo": false,
   "publishProposals": true,
-  "publishIdentity": false,
+  "publishIdentity": true,
   "conceptModules": [
     {
       "title": "Origen de marca",
