@@ -1,0 +1,39 @@
+{
+  "brand": "Nueva Marca",
+  "descriptor": "Presentación de marca · Marca Esencial",
+  "code": "01",
+  "version": "V.01",
+  "demo": true,
+  "publishProposals": false,
+  "publishIdentity": false,
+  "closing": "Gracias por confiar en nosotros.",
+  "socialImage": "",
+  "packageName": "Marca Esencial",
+  "conceptModules": [
+    {
+      "title": "Origen de marca",
+      "type": "text",
+      "hidden": false,
+      "text": "Describe cómo nace el proyecto y qué representa.",
+      "images": []
+    },
+    {
+      "title": "Concepto de marca",
+      "type": "pair",
+      "hidden": false,
+      "text": "Explica la idea central que orienta la identidad.",
+      "images": [
+        {
+          "image": "",
+          "alt": "",
+          "caption": "Concepto"
+        },
+        {
+          "image": "",
+          "alt": "",
+          "caption": "Exploración del concepto"
+        }
+      ]
+    }
+  ]
+}

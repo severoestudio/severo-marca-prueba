@@ -1,0 +1,10 @@
+{
+  "name": "severo-present-v09-marca-esencial",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "preview": "node scripts/build.mjs --preview",
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/test.mjs"
+  }
+}

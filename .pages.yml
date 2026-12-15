@@ -1,0 +1,328 @@
+settings:
+  content:
+    merge: true
+media:
+  input: public/medios
+  output: /medios
+  rename: safe
+  maxsize: 20MB
+  extensions:
+  - jpg
+  - jpeg
+  - png
+  - webp
+  - avif
+  - svg
+  - mp4
+  - webm
+content:
+- name: general
+  label: Información y fundamentos · Marca Esencial
+  type: file
+  path: content/general.json
+  fields:
+  - name: brand
+    label: Nombre de marca
+    type: string
+    required: true
+  - name: packageName
+    label: Paquete de marca
+    type: string
+  - name: descriptor
+    label: Descriptor
+    type: string
+  - name: code
+    label: Código
+    type: string
+  - name: version
+    label: Versión
+    type: string
+  - name: demo
+    label: Es demostración (no se publica)
+    type: boolean
+  - name: publishProposals
+    label: Publicar propuesta(s)
+    type: boolean
+  - name: publishIdentity
+    label: Publicar identidad final
+    type: boolean
+  - name: conceptModules
+    label: Capítulos de fundamentos (agregar, ocultar, eliminar y reordenar)
+    type: object
+    list: true
+    fields:
+    - name: title
+      label: Título
+      type: string
+      required: true
+    - name: hidden
+      label: Ocultar capítulo
+      type: boolean
+      default: false
+    - name: type
+      label: Tipo de capítulo
+      type: select
+      options:
+        values:
+        - label: Texto
+          value: text
+        - label: Imagen grande
+          value: full
+        - label: Dos imágenes
+          value: pair
+        - label: Galería / variantes de logotipo
+          value: gallery
+        - label: Paleta cromática
+          value: palette
+        - label: Sistema tipográfico (imágenes o SVG)
+          value: typography
+        - label: Territorio de marca (radar)
+          value: radar
+        - label: Video
+          value: video
+    - name: text
+      label: Texto
+      type: text
+    - name: images
+      label: Imágenes (añade tantas como necesites)
+      type: object
+      list: true
+      fields:
+      - name: image
+        label: Imagen o SVG
+        type: image
+      - name: alt
+        label: Descripción accesible
+        type: string
+      - name: caption
+        label: Pie de imagen o nombre de la variante / familia
+        type: string
+    - name: colors
+      label: Colores
+      type: object
+      list: true
+      fields:
+      - name: title
+        label: Nombre
+        type: string
+      - name: hex
+        label: 'HEX #RRGGBB'
+        type: string
+    - name: attributes
+      label: Atributos del radar (0 a 6)
+      type: object
+      list: true
+      fields:
+      - name: title
+        label: Atributo
+        type: string
+      - name: value
+        label: Valor de 0 a 6
+        type: number
+    - name: video
+      label: Video (ruta /medios/... o enlace HTTPS directo)
+      type: string
+  - name: closing
+    label: Mensaje de cierre
+    type: text
+  - name: socialImage
+    label: Imagen para compartir
+    type: image
+- name: propuesta-01
+  label: Propuesta de marca
+  type: file
+  path: content/propuesta-01.json
+  fields:
+  - name: active
+    label: Mostrar esta propuesta
+    type: boolean
+  - name: title
+    label: Nombre de la dirección
+    type: string
+  - name: subtitle
+    label: Descripción breve
+    type: text
+  - name: modules
+    label: Capítulos (agregar, eliminar, ocultar y reordenar)
+    type: object
+    list: true
+    fields:
+    - name: title
+      label: Título
+      type: string
+      required: true
+    - name: hidden
+      label: Ocultar capítulo
+      type: boolean
+      default: false
+    - name: type
+      label: Tipo de capítulo
+      type: select
+      options:
+        values:
+        - label: Texto
+          value: text
+        - label: Imagen grande
+          value: full
+        - label: Dos imágenes
+          value: pair
+        - label: Galería / variantes de logotipo
+          value: gallery
+        - label: Paleta cromática
+          value: palette
+        - label: Sistema tipográfico (imágenes o SVG)
+          value: typography
+        - label: Territorio de marca (radar)
+          value: radar
+        - label: Video
+          value: video
+    - name: text
+      label: Texto
+      type: text
+    - name: images
+      label: Imágenes (añade tantas como necesites)
+      type: object
+      list: true
+      fields:
+      - name: image
+        label: Imagen o SVG
+        type: image
+      - name: alt
+        label: Descripción accesible
+        type: string
+      - name: caption
+        label: Pie de imagen o nombre de la variante / familia
+        type: string
+    - name: colors
+      label: Colores
+      type: object
+      list: true
+      fields:
+      - name: title
+        label: Nombre
+        type: string
+      - name: hex
+        label: 'HEX #RRGGBB'
+        type: string
+    - name: attributes
+      label: Atributos del radar (0 a 6)
+      type: object
+      list: true
+      fields:
+      - name: title
+        label: Atributo
+        type: string
+      - name: value
+        label: Valor de 0 a 6
+        type: number
+    - name: video
+      label: Video (ruta /medios/... o enlace HTTPS directo)
+      type: string
+- name: identidad
+  label: Identidad final y entregables
+  type: file
+  path: content/identidad.json
+  fields:
+  - name: approved
+    label: Dirección aprobada
+    type: select
+    options:
+      values:
+      - label: Propuesta 01
+        value: propuesta-01
+      - label: Identidad personalizada
+        value: custom
+  - name: mode
+    label: Tratamiento de capítulos finales
+    type: select
+    options:
+      values:
+      - label: Heredar propuesta y añadir capítulos
+        value: inherit
+      - label: Reemplazar con capítulos propios
+        value: replace
+  - name: intro
+    label: Introducción
+    type: text
+  - name: modules
+    label: Capítulos (agregar, eliminar, ocultar y reordenar)
+    type: object
+    list: true
+    fields:
+    - name: title
+      label: Título
+      type: string
+      required: true
+    - name: hidden
+      label: Ocultar capítulo
+      type: boolean
+      default: false
+    - name: type
+      label: Tipo de capítulo
+      type: select
+      options:
+        values:
+        - label: Texto
+          value: text
+        - label: Imagen grande
+          value: full
+        - label: Dos imágenes
+          value: pair
+        - label: Galería / variantes de logotipo
+          value: gallery
+        - label: Paleta cromática
+          value: palette
+        - label: Sistema tipográfico (imágenes o SVG)
+          value: typography
+        - label: Territorio de marca (radar)
+          value: radar
+        - label: Video
+          value: video
+    - name: text
+      label: Texto
+      type: text
+    - name: images
+      label: Imágenes (añade tantas como necesites)
+      type: object
+      list: true
+      fields:
+      - name: image
+        label: Imagen o SVG
+        type: image
+      - name: alt
+        label: Descripción accesible
+        type: string
+      - name: caption
+        label: Pie de imagen o nombre de la variante / familia
+        type: string
+    - name: colors
+      label: Colores
+      type: object
+      list: true
+      fields:
+      - name: title
+        label: Nombre
+        type: string
+      - name: hex
+        label: 'HEX #RRGGBB'
+        type: string
+    - name: attributes
+      label: Atributos del radar (0 a 6)
+      type: object
+      list: true
+      fields:
+      - name: title
+        label: Atributo
+        type: string
+      - name: value
+        label: Valor de 0 a 6
+        type: number
+    - name: video
+      label: Video (ruta /medios/... o enlace HTTPS directo)
+      type: string
+  - name: driveUrl
+    label: Enlace HTTPS de Google Drive
+    type: string
+  - name: driveText
+    label: Texto del botón de entrega
+    type: string

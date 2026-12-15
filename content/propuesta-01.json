@@ -1,0 +1,96 @@
+{
+  "active": true,
+  "title": "Dirección creativa",
+  "subtitle": "Contenido de ejemplo. Personaliza la justificación visual de la marca.",
+  "modules": [
+    {
+      "title": "Construcción de identidad",
+      "type": "gallery",
+      "hidden": false,
+      "text": "Explica las decisiones gráficas que responden al concepto.",
+      "images": [
+        {
+          "image": "",
+          "alt": "",
+          "caption": "Exploración gráfica"
+        },
+        {
+          "image": "",
+          "alt": "",
+          "caption": "Construcción de marca"
+        }
+      ]
+    },
+    {
+      "title": "Logotipo principal",
+      "type": "full",
+      "hidden": false,
+      "text": "",
+      "images": [
+        {
+          "image": "",
+          "alt": "",
+          "caption": "Logotipo principal"
+        }
+      ]
+    },
+    {
+      "title": "Variantes funcionales",
+      "type": "gallery",
+      "hidden": false,
+      "text": "",
+      "images": [
+        {
+          "image": "",
+          "alt": "",
+          "caption": "Variante secundaria"
+        },
+        {
+          "image": "",
+          "alt": "",
+          "caption": "Variante simplificada"
+        },
+        {
+          "image": "",
+          "alt": "",
+          "caption": "Símbolo (si aplica)"
+        }
+      ]
+    },
+    {
+      "title": "Versiones cromáticas y monocromáticas",
+      "type": "gallery",
+      "hidden": false,
+      "text": "",
+      "images": [
+        {
+          "image": "",
+          "alt": "",
+          "caption": "Versión cromática"
+        },
+        {
+          "image": "",
+          "alt": "",
+          "caption": "Versión monocromática"
+        }
+      ]
+    },
+    {
+      "title": "Paleta cromática",
+      "type": "palette",
+      "hidden": false,
+      "text": "",
+      "images": [],
+      "colors": [
+        {
+          "title": "Color de ejemplo",
+          "hex": "#A470FF"
+        },
+        {
+          "title": "Color de ejemplo 02",
+          "hex": "#111111"
+        }
+      ]
+    }
+  ]
+}
