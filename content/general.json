@@ -1,11 +1,11 @@
 {
-  "brand": "Nueva Marca",
+  "brand": "Severo Marca Prueba",
   "packageName": "Marca Esencial",
   "descriptor": "Presentación de marca · Marca Esencial",
   "code": "0001",
   "version": "V.01",
-  "demo": true,
-  "publishProposals": false,
+  "demo": false,
+  "publishProposals": true,
   "publishIdentity": false,
   "conceptModules": [
     {
